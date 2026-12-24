@@ -1,0 +1,17 @@
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Build output
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+
+# TwinCAT generated compiled libraries
+*.compiled-library
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini

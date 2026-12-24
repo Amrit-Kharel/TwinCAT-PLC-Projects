@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.13">
+  <POU Name="Scale_with_limits" Id="{71bdb8fa-3548-493a-9ecf-4bc46a8ab0b3}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK Scale_with_limits
+VAR_INPUT
+	x:LREAL;
+	In_LowLimit:LREAL;
+	In_HighLimit:LREAL;
+	Out_LowLimit:LREAL;
+	Out_HighLimit:LREAL;
+	END_VAR
+VAR_OUTPUT
+	y:LREAL;
+END_VAR
+VAR
+	k:LREAL;
+	b:LREAL;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[//* THIS fb scaling output y according given input low and high limits and output low and high limits
+// First calculate factor k   ==> k = delta y / delta x 
+
+k:=(Out_HighLimit-Out_LowLimit)/(In_HighLimit-In_LowLimit);
+
+// Then calculate offset b ==>>  solve b from from y=k*x+b  ==> b=y-(k*x) 
+
+b:=Out_HighLimit-(k*In_HighLimit);
+
+// Then insert k and b to the formula   y=k*m+b
+
+y:=k*x+b;]]></ST>
+    </Implementation>
+    <LineIds Name="Scale_with_limits">
+      <LineId Id="3" Count="10" />
+      <LineId Id="2" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

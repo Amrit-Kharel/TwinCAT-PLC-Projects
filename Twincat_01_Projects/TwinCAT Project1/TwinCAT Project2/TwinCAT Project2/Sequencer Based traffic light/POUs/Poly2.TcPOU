@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.13">
+  <POU Name="Poly2" Id="{7335e402-e0f2-4d80-b2f2-b3f8df1701ac}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK Poly2
+VAR_INPUT
+	X:LREAL;
+END_VAR
+VAR_OUTPUT
+	Y:LREAL;
+END_VAR
+VAR
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[Y:=(X*X)+(3*X)+1;]]></ST>
+    </Implementation>
+    <LineIds Name="Poly2">
+      <LineId Id="9" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

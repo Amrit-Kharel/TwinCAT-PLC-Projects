@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<TcLicenseInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2011/11/TcLicenseInfo">
+	<LicenseInfo>
+		<SystemId>{2B5388D7-D43F-07C0-CF0E-B668D86A0A2C}</SystemId>
+		<IssueTime>2024-09-20T09:41:00</IssueTime>
+		<ExpireTime>2024-09-28T00:00:00</ExpireTime>
+		<LicenseKey>4c62a85ffc6b74ac90e61b9b71abd7f360bfa24ef878e935b8f4f950f1ae71fc6e969f3ffe74c4f2fb02935dbe04c16dd44651308692e6f1788a115b056680feea41a356d0490c274d1336670364f2a685a929903724383ffcfdcbfcbb7d4d2bc6b73fe0a14ad784dd7d755473e3d1c6b66d57ca2a150a356c52013ed3e8927287ce6b2b2451502c86b3899915e6d0d8cb4871a9d2c7ae19c954acc9abce0104f8991fa2aed7784d23939f92043f321023d033371a0ec21a6a092bf7af2fc5cf7599e333b6364839cbf6334b0f793f2f54a32c701f1afaa1143e228de82ec9cf67fe85a4b825b4e24942fe8540bbbd7131123f2a4056644af9a76ce884f00dd1</LicenseKey>
+		<License>
+			<LicenseId>{4C256767-E6E6-4AF5-BD68-9F7ABAD0C200}</LicenseId>
+			<Name>TC3 ADS</Name>
+			<OrderNo>TC1000</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{3FF18E97-7754-401B-93FB-70544DE28A13}</LicenseId>
+			<Name>TC3 IO</Name>
+			<OrderNo>TC1100</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{66689887-CCBD-452C-AC9A-039D997C6E66}</LicenseId>
+			<Name>TC3 PLC</Name>
+			<OrderNo>TC1200</OrderNo>
+		</License>
+	</LicenseInfo>
+</TcLicenseInfo>

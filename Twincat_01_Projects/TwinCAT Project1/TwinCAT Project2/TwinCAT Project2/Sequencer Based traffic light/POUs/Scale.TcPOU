@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.13">
+  <POU Name="Scale" Id="{b5b0f262-633b-4d92-a51e-7dac74e396c9}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK Scale
+VAR_INPUT
+	x:LREAL;
+	K:LREAL;
+	b:LREAL;
+END_VAR
+VAR_OUTPUT
+	Y:LREAL;
+END_VAR
+VAR
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[// THIS FB SCALLING OUTPUT Y ACCORDING K(MULTIPLY)  AND B (OFFSET)
+Y:=K*X+b;]]></ST>
+    </Implementation>
+    <LineIds Name="Scale">
+      <LineId Id="9" Count="0" />
+      <LineId Id="14" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>
